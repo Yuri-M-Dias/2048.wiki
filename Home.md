@@ -34,4 +34,6 @@
 * Tempo de jogo (Maior pontuação no tempo x)
 * Screenshots compartilhadas em mais redes sociais (atualmente a integração é somente com o Twitter).
 
-## Resultados das avaliação ##
+## Resultados das Avaliações ##
+Avaliações realizadas utilizando os checklists do Capítulo 03 do livro Code Complete.
+
