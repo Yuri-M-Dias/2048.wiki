@@ -24,6 +24,7 @@ O jogo deve ser jogável com apenas 4 teclas de direcionamento, que indicam quan
 | RFUN 2 | O sistema deverá disponibilizar opção de compartilhamento dos resultados nas redes sociais facebook e twitter |
 | RFUN 3 | O sistema deverá disponibilizar tempo total gasto para finalizar a partida ao atingir os objetivos do modo escolhido, junto de um resultado com a pontuação do usuário. |
 | RFUN 4 | O sistema deverá disponibilizar o número da maior célula atingida das partidas jogadas. |
+| RFUN 5 | O sistema deverá avisar o usuário caso não haja mais formas de movimentação dos blocos e finalizar a partida, oferecendo opção de início de outra partida. |
 
 #### 3.1.1 Requisito Funcional 1 - RFUN1
 
