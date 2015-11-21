@@ -3,24 +3,25 @@
 ##Capítulo 10: Problemas gerais utilizando variáveis
 | Inicializando variáveis |  Resultados |
 |---------------------------|----------|
-| Cada subrotina checa pela validação dos dados de entrada? |  |
-| O código declara variáveis onde elas são usadas pela primeira vez? | |
-| O código inicializa as variáveis enquanto elas são declaradas, se possível? | |
-| O código inicializa variáveis perto de onde elas são utilizadas pela primeira vez, se não for possível declarar e inicializar elas ao mesmo tempo?|  |
-| Os contadores e acumuladores são inicializados propriamente e, se necessário, reinicializados cada vez que são utilizados? |  |
-| As variáveis são reinicializadas propriamente no código que é executado repetidamente? |  |
-| O código compila sem avisos do compilador?| |
-| Se a sua linguagem usa de declarações implícitas, você compensou pelos problemas que eles causam?|  |
+| Cada subrotina checa pela validação dos dados de entrada? | Não.  |
+| O código declara variáveis onde elas são usadas pela primeira vez? | Nem sempre. |
+| O código inicializa as variáveis enquanto elas são declaradas, se possível? | Em geral, sim. |
+| O código inicializa variáveis perto de onde elas são utilizadas pela primeira vez, se não for possível declarar e inicializar elas ao mesmo tempo?| Na maioria das vezes sim. |
+| Os contadores e acumuladores são inicializados propriamente e, se necessário, reinicializados cada vez que são utilizados? | São inicializados propriamente, mas não reinicializados, pois são temporários. |
+| As variáveis são reinicializadas propriamente no código que é executado repetidamente? | Não é necessário. |
+| O código compila sem avisos do compilador?| É interpretado, não compilado... |
+| Se a sua linguagem usa de declarações implícitas, você compensou pelos problemas que eles causam?| Sim, utilizando de prototype. |
 
 | Outras considerações utilizando dados | Resultado| 
 |---------------------------|----------|
-| Todas as variáveis tem o menor escopo o possível? |  |
-| As referências para as variáveis estão o mais próxima o possível, tanto de cada referência para uma variável e em tempo total de vida? |  |
-| As estruturas de controle correspondem aos tipos de dados? | |
-| Todos os tipos declarados estão sendo usados? | |
-| Todas as variáveis estão afixadas em tempos apropriados, isto é, estão balanceadas entre a flexibilidade de afixação tardia e o aumento de complexidade relacionado a afixação tardia? | |
-| Cada variável tem apenas um propósito? | |
-| O significado de cada variável é explícito, sem subentedimentos?|  |
+| Todas as variáveis tem o menor escopo o possível? | Dentro da mesma herança, sim. |
+| As referências para as variáveis estão o mais próxima o possível, tanto de cada referência para uma variável e em tempo total de vida? | Não exatamente, visto a utilização do prototype. |
+| As estruturas de controle correspondem aos tipos de dados? | Em sua maioria, sim. |
+| Todos os tipos declarados estão sendo usados? | Sim. |
+| Todas as variáveis estão afixadas em tempos apropriados, isto é, estão balanceadas entre a flexibilidade de afixação tardia e o aumento de complexidade relacionado a afixação tardia? | Não. |
+| Cada variável tem apenas um propósito? | Sim. |
+| O significado de cada variável é explícito, sem subentedimentos?| Na maioria da vezes, sim, mas não em casos utilizando prototype. |
+
 ##Capítulo 11: Poder na nomeação de variáveis
 |Considerações gerais de nomeação | Resultados |
 |---------------------------|----------|
