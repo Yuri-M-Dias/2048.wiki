@@ -70,14 +70,14 @@
 ##Capítulo 14: Organização de código 
 |Organização de código direto | Resultado |
 |---------------------------|----------|
-| O código faz dependências entre as asserções óbvias? |  |
-| A nomeação de rotinas faz as dependências óbvias? |  |
-| Os parâmetros das rotinas fazem as dependências óbvias? |  |
-| Os comentários descrevem dependências que seriam confusas de outra maneira? |  |
-| As variáveis da casa foram checadas para dependências sequenciais em partes críticas do código? |  |
-| O código é lido do topo para o fundo? |  |
-| As afirmações estão agrupadas? |  |
-| Afirmações relativamente independentes foram movidas para as suas próprias rotinas? |  |
+| O código faz dependências entre as asserções óbvias? | Sim, nomeadas. |
+| A nomeação de rotinas faz as dependências óbvias? | Sim. |
+| Os parâmetros das rotinas fazem as dependências óbvias? | Sim. |
+| Os comentários descrevem dependências que seriam confusas de outra maneira? | Sim  |
+| As variáveis da casa foram checadas para dependências sequenciais em partes críticas do código? | Sim. |
+| O código é lido do topo para o fundo? | Sim, porém tem vários arquivos diferentes de dependências necessárias para o desenvolvimento. |
+| As afirmações estão agrupadas? | Não, estão espalhadas em cada função. |
+| Afirmações relativamente independentes foram movidas para as suas próprias rotinas? | A grande maioria, sim. |
 ##Capítulo 32: Código Auto-Documentado
 
 | CHECKLIST: Boas Práticas em Comentários no Código | Resultados |
