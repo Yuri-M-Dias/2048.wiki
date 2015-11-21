@@ -24,49 +24,50 @@
 ##Capítulo 11: Poder na nomeação de variáveis
 |Considerações gerais de nomeação | Resultados |
 |---------------------------|----------|
-| O nome representa totalmente e corretamente o que a variável representa/soluciona? | |
-| O nome representa um problema do mundo real ao invés de alguma solução específica da linguagem? | | 
-| O nome é grande o bastante para que você não tenha que decifrá-lo? | |
-| Valores computadorizados, se existirem, estão no final do nome? | |
-| O nome utiliza contador ou index ao invés de “num”? |  |
+| O nome representa totalmente e corretamente o que a variável representa/soluciona? | Sim, na maioria, porém temos problemas como “over” para representar o GameOver. |
+| O nome representa um problema do mundo real ao invés de alguma solução específica da linguagem? |Sim | 
+| O nome é grande o bastante para que você não tenha que decifrá-lo? | Não o bastante, mas a maioria do código sim.|
+| Valores computadorizados, se existirem, estão no final do nome? |Não existem. |
+| O nome utiliza contador ou index ao invés de “num”? | Não, utilizando “pos” em alguns lugares. |
 
 | Nomeação de tipos de dados específicos | Resultados |
 |---------------------------|----------|
-| As variáveis de indexação de laços são relevantes(diferentes de i, j, k ou se o laço é maior de duas linhas, ou está neste)?| |
-| Todas as variáveis “temporárias” foram renomeadas para algo mais relevante? | |
-| As variáveis boolenas estão nomeadas de forma que o seu significado quando Verdeiras está claro? | |
-|Os tipos parecidos com enum incluem um prefixo ou sufixo que indica a categoria- por exemplo, Cor para CorVermelho, CorVerde…?| |
-| As constantes nomeadas estão nomeadas pelas entidades abstratas que elas representam ou pelos números que elas referem?|  |
+| As variáveis de indexação de laços são relevantes(diferentes de i, j, k ou se o laço é maior de duas linhas, ou está neste)?| Não, a maioria tem nomes como i, j...|
+| Todas as variáveis “temporárias” foram renomeadas para algo mais relevante? | Não o bastante, mas alguma sim. |
+| As variáveis boolenas estão nomeadas de forma que o seu significado quando Verdeiras está claro? |Sim |
+|Os tipos parecidos com enum incluem um prefixo ou sufixo que indica a categoria- por exemplo, Cor para CorVermelho, CorVerde…?| Não. |
+| As constantes nomeadas estão nomeadas pelas entidades abstratas que elas representam ou pelos números que elas referem?| Sim, utilizando de prototype. |
 
 | Convenções de Nomeação | Resultados |
 |---------------------------|----------|
-| A convenção distingue entre dados locais, classes e globais? | |
-| A convenção distingue entre tipos nomeados, constantes nomeadas, tipos enumerados e variáveis? |  |
-| A convenção identifica parâmetros de entrada para as linguagens que não os fazem obrigatórios? | |
-| A convenção é mais compatível o possível com convenções padrões da linguagem?| |
-| Os nomes estão formatados para legibilidade?| |
+| A convenção distingue entre dados locais, classes e globais? | Não. |
+| A convenção distingue entre tipos nomeados, constantes nomeadas, tipos enumerados e variáveis? | Não. |
+| A convenção identifica parâmetros de entrada para as linguagens que não os fazem obrigatórios? | Mais ou menos, com prototype. |
+| A convenção é mais compatível o possível com convenções padrões da linguagem?| Sim, na maioria. |
+| Os nomes estão formatados para legibilidade?| A maioria, sim. |
 
 | Nomes curtos | Resultados |
 |---------------------------|----------|
-| O código usa nomes longos(a menos que seja necessário o uso de nomes curtos)?| |
-| O código evita abreviações que poupam apenas um caracter? | |
-| Todas as palavras são abreviadas com consistência? | |
-| Os nomes são pronunciáveis? | |
-| Nomes que podem ser pronunciados errôneamente são evitados? | |
-| Nomes curtos estão documentados em tabelas de tradução? |  |
+| O código usa nomes longos(a menos que seja necessário o uso de nomes curtos)?| Não o bastante, só as vezes.|
+| O código evita abreviações que poupam apenas um caracter? |Sim. |
+| Todas as palavras são abreviadas com consistência? | Sim. |
+| Os nomes são pronunciáveis? | Sim. |
+| Nomes que podem ser pronunciados errôneamente são evitados? | Sim. |
+| Nomes curtos estão documentados em tabelas de tradução? | Não. |
 
 | Problemas comuns: você evitou… | Resultados |
 |---------------------------|----------|
-|... nomes que podem ser confundidos? |  |
-| … nomes com significados semelhantes?| |
-| … nomes que são diferentes por apenas um ou dois caracteres? |  |
-| … nomes que tem sons parecidos?| |
-| … nomes que usam numerais? |  |
-| … nomes que são escritos errados de forma intencional para fazer eles mais curtos?|  |
-| … nomes que são comunmente escritos errado?| |
-| ... nomes que conflitam com padrões de dependências, rotinas ou nomes pré determinados?| |
-| .. nomes totalmente arbitrárias? | |
-| … nomes difíceis de ler? | |
+|... nomes que podem ser confundidos? | Não o bastante. |
+| … nomes com significados semelhantes?| Sim. |
+| … nomes que são diferentes por apenas um ou dois caracteres? | Sim. |
+| … nomes que tem sons parecidos?| Sim. |
+| … nomes que usam numerais? | Sim. |
+| … nomes que são escritos errados de forma intencional para fazer eles mais curtos?| Não o bastante. |
+| … nomes que são comunmente escritos errado?| Sim. |
+| ... nomes que conflitam com padrões de dependências, rotinas ou nomes pré determinados?| Não o bastante. |
+| .. nomes totalmente arbitrárias? | Não o bastante, em algumas lugares os nomes são estranhos. |
+| … nomes difíceis de ler? | Sim. |
+
 ##Capítulo 14: Organização de código 
 |Organização de código direto | Resultado |
 |---------------------------|----------|
