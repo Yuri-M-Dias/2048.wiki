@@ -1,4 +1,5 @@
-#Checklists Code Complete
+#Checklists Code Complete.
+[Acesse o link no Github!](https://github.com/Yuri-M-Dias/2048/wiki/Aplica%C3%A7%C3%A3o-das-Checklists-do-Code-Complete.)
 #Capítulos: 31, 32, 11, 10 e 14.
 ##Capítulo 10: Problemas gerais utilizando variáveis
 | Inicializando variáveis |  Resultados |
