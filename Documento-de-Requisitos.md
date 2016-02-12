@@ -1,5 +1,11 @@
 #Documento de Especificação de Requisitos
+>Daniel de Oliveira
 
+>Gabriela Aimée
+
+>Rafael Canêdo
+
+>Yuri Matheus Dias
 **2048**
 
 ## 1.                  Introdução
