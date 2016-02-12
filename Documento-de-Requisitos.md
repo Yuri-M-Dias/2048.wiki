@@ -1,4 +1,5 @@
-#Documento de Especificação de Requisitos
+#Documento de Especificação de Requisitos - **2048**
+#Autores:
 >Daniel de Oliveira
 
 >Gabriela Aimée
@@ -6,7 +7,6 @@
 >Rafael Canêdo
 
 >Yuri Matheus Dias
-**2048**
 
 ## 1.                  Introdução
 
