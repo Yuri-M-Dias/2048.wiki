@@ -19,9 +19,6 @@ Tem-se os seguintes requisitos não funcionais e concerns:
 ---------------------------
 A visão de casos de uso se encontra representada em um Diagrama de Casos de Uso, disponivel para visualização no link a seguir.
 [Diagrama de Casos de Uso](https://raw.githubusercontent.com/Yuri-M-Dias/2048/master/diagrams/Casos%20de%20Uso%202048%20.png)
-###Detalhamento dos casos de uso
-
-**ADICIONAR TODOS OS CASOS DE USO E OS SEUS DETALHAMENTOS AQUI**
 
 4.Visão Lógica e de Implementação 
 -------------------------------------

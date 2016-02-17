@@ -34,23 +34,17 @@ O jogo deve ser jogável com apenas 4 teclas de direcionamento, que indicam quan
 
 #### 3.1.1 Requisito Funcional 1 - RFUN1
 
-O sistema deverá disponibilizar cinco modos de jogo: fácil, normal, difícil, relógio e reverso.
+O sistema deverá disponibilizar cinco modos de jogo: fácil, normal, relógio e difícil.
 
 *Descrição dos modos*
 
-**Fácil**: o jogador deverá mover os blocos dispostos no grid para os lados, somando blocos de valores correspondentes até atingir 2048. Os blocos assumem potências de 2 como valor, sendo que no início surgirão 2 blocos de valor 2 ou 4 aleatoriamente nos espaços disponíveis do grid e a partir de cada movimentação um novo bloco surgirá sob essas mesmas condições. Não há tempo limite para atingir o resultado, e o jogo acaba caso o resultado 2048 seja obtido (vitória) ou todos os espaços estejam ocupados e não haja possibilidade de soma através da movimentação dos blocos dispostos. Para auxílio da tarefa, o jogador terá acesso ao recurso descrito a seguir três vezes durante a partida.
+**Fácil**: o jogador deverá mover os blocos dispostos no grid para os lados, somando blocos de valores correspondentes até atingir 2048. Os blocos assumem potências de 2 como valor, sendo que no início surgirão 2 blocos de valor 2 ou 4 aleatoriamente nos espaços disponíveis do grid e a partir de cada movimentação um novo bloco surgirá sob essas mesmas condições. Não há tempo limite para atingir o resultado, e o jogo acaba caso o resultado 1024 seja obtido (vitória) ou todos os espaços estejam ocupados e não haja possibilidade de soma através da movimentação dos blocos dispostos. 
 
-**Recurso**: o jogador poderá desfazer até os últimos três movimentos realizados, com mínimo de três movimentações entre o uso do recurso.
+**Normal/Clássico**: possui as mesmas condições do modo Fácil, porém a condição de vitória é de atingir o resultado de 2048
 
-**Normal/Clássico**: possui as mesmas condições do modo Fácil, com exceção do acesso ao recurso disponível no mesmo.
+**Relógio**: possui condições próximas do modo Clássico, porém as o jogador pode escolher um tempo máximo para chegar na condição de vitória, recebendo Game Over caso não consiga atingir a célula no tempo escolhido.
 
-**Difícil**: possui condições próximas do modo Normal/Clássico, com a adição de um empecilho nas partidas, descrito a seguir.
-
-**Empecilho**: após cada movimentação de blocos realizada, serão aleatoriamente ofuscados 4 blocos/espaços do grid, exceto os blocos iniciais e os novos blocos de valor 2 que surgirão nos espaços disponíveis após cada movimentação.
-
-**Relógio**: possui condições próximas do modo Difícil, com substituição do empecilho existente pelo descrito a seguir.
-
-**Empecilho**: o jogador deverá atingir o objetivo do game, mas com tempo limitado. A partida iniciará com 5 segundos disponíveis num cronômetro regressivo disposto na tela e serão somados ao cronômetro 2 segundos, caso nenhum bloco seja somado como resultado de uma movimentação, e 3 caso um ou mais blocos sejam somados como resultado de uma movimentação.
+**Difícil**: possui condições semelhantes ao modo Relógio, porém jogador deverá atingir o objetivo do game, mas com tempo limitado. A partida iniciará com 5 segundos disponíveis num cronômetro regressivo disposto na tela e serão somados ao cronômetro 2 segundos, caso nenhum bloco seja somado como resultado de uma movimentação, e 3 caso um ou mais blocos sejam somados como resultado de uma movimentação.
 
 #### 3.1.1 Requisito Funcional 2 - RFUN2
 
@@ -92,10 +86,61 @@ Todo o código-fonte deverá estar documentado segundo padrões e comentários, 
 
 As adições de conteúdo ao software deverão respeitar as mesmas tecnologias utilizadas pelo sistema original, feitas em Javascript com o estilo de código condizente.
 
-### 3.6     Observações Legais, de Direitos Autorais etc
+### 4     Observações Legais, de Direitos Autorais etc
 
 Como resultado da licença utilizada no jogo original(MIT), o jogo também deve ser oferecido utilizando da mesma, onde, por padrão, todo o resultado saindo da base desse software deve ser oferecido nas mesmas condições de gratuidade e distribuição.
 
-### 3.7     Padrões Aplicáveis
+### 5     Padrões Aplicáveis
 
 Teremos apenas o padrão i18n de internacionalização, que pode ser aplicado na tradução do menu do sistema e em demais funcionalidades que precisem de textos no jogo.
+
+### 6 Detalhamento dos casos de uso
+#### 6.1 CSU 1 - Movimentar e mesclar células
+**Ator**:Jogador
+**Descrição**: O jogador deve ser capaz de movimentar as células no tabuleiro, e as mesclar caso sejam de números iguais.
+**Relação com os requisitos**: 
+
+#### 6.2 CSU 2 - Gerar Células Aleatórias
+**Ator**: Sistema
+**Descrição**: O sistema deve gerar células novas aleatórias todas as vezes que duas células forem mescladas e que um movimento for feito. As células devem ser de 2 ou 4, também decididos aleatóriamente.
+**Relação com os requisitos**: RFUN5
+
+#### 6.3 CSU 3 - Diferir células visualmente
+**Ator**: Sistema
+**Descrição**: O sistema deve gerar uma cor diferente para cada número de célula, parando no 4096 e deixando os números subsequentes com a mesma cor gerada para o 4096.
+**Relação com os requisitos**:
+
+#### 6.4 CSU 4 - Reiniciar/Continuar/Game Over
+**Ator**: Jogador
+**Descrição**: O jogador deve poder reiniciar o jogo em qualquer momento. Quando receber um Game Over por não ter mais movimentos possíveis, o jogo também deve poder ser reiniciado. O jogo também deve salvar o estado atual, permitindo continuar a jogar depois.
+**Relação com os requisitos**: RFUN5
+
+#### 6.5 CSU 5 - Jogar Modo Fácil
+**Ator**: Jogador
+**Descrição**: Todas as regras anteriores são aplicáveis, porém o jogo é considerado ganho quando ele consegue formar uma célula com o número 1024.
+**Relação com os requisitos**: RFUN1
+
+#### 6.6 CSU 6 - Jogar Modo Clássico
+**Ator**: Jogador
+**Descrição**: Todas as regras anteriores são aplicáveis, porém o jogo é considerado ganho quando ele consegue formar uma célula com o número 2048.
+**Relação com os requisitos**: RFUN1
+
+#### 6.7 CSU 7 - Jogar Modo Relógio
+**Ator**: Jogador
+**Descrição**: Funciona como o modo Clássico, porém o jogador pode setar um tempo máximo de jogo, onde ele irá ter um Game Over caso não consiga chegar no número 2048 antes do tempo especificado.
+**Relação com os requisitos**: RFUN1
+
+#### 6.8 CSU 8  - Jogar Modo Difícil
+**Ator**: Jogador
+**Descrição**: Funcionará como o Modo Relógio, porém quatro células escolhidas aleatoriamente irão ser obfuscadas e o jogador não poderá ver qual é o número delas. O jogador deverá atingir o objetivo do Modo Clássico, mas com tempo limitado. A partida iniciará com 5 segundos disponíveis num cronômetro regressivo disposto na tela e serão somados ao cronômetro 2 segundos, caso nenhum bloco seja somado como resultado de uma movimentação, e 3 caso um ou mais blocos sejam somados como resultado de uma movimentação, com um segundo adicional para cada bloco somado.
+**Relação com os requisitos**: RFUN1, RFUN3
+
+#### 6.9 CSU 9 - Compartilhar Resultados em Rede Social
+**Ator**: Jogador
+**Descrição**: O Jogador, ao ganhar o jogo em qualquer modo, pode escolher compartilhar seu resultado nas redes sociais Facebook e Twitter, com o seu tempo de jogo, pontução e modo de jogo vencido.
+**Relação com os requisitos**: RFUN2
+
+#### 6.10 CSU 10 - Visualizar Tempo, Pontuação, Recorde e Maior Célula atigida
+**Ator**: Jogador
+**Descrição**: O jogador deverá poder ver seu tempo de jogo, sua pontuação atual, o seu recorde até agora e a maior célula atingida de todos os tempos.
+**Relação com os requisitos**: RFUN4, RFUN3
