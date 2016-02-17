@@ -18,16 +18,16 @@ Tem-se os seguintes requisitos não funcionais e concerns:
 3.Visão de Casos de Uso
 ---------------------------
 A visão de casos de uso se encontra representada em um Diagrama de Casos de Uso, disponivel para visualização no link a seguir.
-[Diagrama de Casos de Uso](https://raw.githubusercontent.com/Yuri-M-Dias/2048/master/diagrams/Casos%20de%20Uso%202048%20.png)
+[Diagrama de Casos de Uso](https://github.com/Yuri-M-Dias/2048/blob/master/diagrams/Casos%20de%20Uso%202048.png)
 
 4.Visão Lógica e de Implementação 
 -------------------------------------
 Para a implementação, utilizamos de uma divisão básica em arquivos, que também podem ser definidos por funções/protótipos, com simples dependências entre eles. A lógica do que cada função deve fazer está separada dentro da própria função utilizando de protótipos, e utilizando de função parecidas como objetos para fazer operações em função que ele depende.
 A visão lógica da arquitetura se encontra representada em um diagrama de relacionamentos. Porém, é necessário ressaltar que em JavaScript não utiliza de uma orientação a objetos rígida como em linguagens Orientadas a Objetos, sendo que no JavaScript temos os “prototypes”, que permitem utilizar de funções para simular uma orientação a objetos. A visualização está disposta no link a seguir:
-[Diagrama de Relacionamentos]()
+[Diagrama de Relacionamentos](https://github.com/Yuri-M-Dias/2048/blob/master/diagrams/Diagrama%20de%20Relacionamentos%20-%202048.png)
 
 
 5.Qualidade e Padrões
 --------------------------
-Seguiremos o padrão original, utilizando de CamelCase para cada variável/classe/protótipo que seja utilizado em outros lugares, e a notação de “_” para separar o nome dos arquivos utilizados. O restante dessas informações está no [Documento de Convenção de Nomes]().
+Seguiremos o padrão original, utilizando de CamelCase para cada variável/classe/protótipo que seja utilizado em outros lugares, e a notação de “_” para separar o nome dos arquivos utilizados. O restante dessas informações está no [Documento de Convenção de Nomes](https://github.com/Yuri-M-Dias/2048/wiki/Conven%C3%A7%C3%A3o-de-Nomes).
 
