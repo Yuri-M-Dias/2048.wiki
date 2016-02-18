@@ -26,13 +26,33 @@ O jogo deve ser jogável com apenas 4 teclas de direcionamento, que indicam quan
 
 | RFUN | Descrição |
 |----------|---------------|
-| RFUN 1 | O sistema deverá disponibilizar cinco modos de jogo: fácil, normal, difícil erelógio  |
-| RFUN 2 | O sistema deverá disponibilizar opção de compartilhamento dos resultados nas redes sociais facebook e twitter |
-| RFUN 3 | O sistema deverá disponibilizar tempo total gasto para finalizar a partida ao atingir os objetivos do modo escolhido, junto de um resultado com a pontuação do usuário. |
-| RFUN 4 | O sistema deverá disponibilizar o número da maior célula atingida das partidas jogadas. |
-| RFUN 5 | O sistema deverá avisar o usuário caso não haja mais formas de movimentação dos blocos e finalizar a partida, oferecendo opção de início de outra partida. |
+| RFUN 1| O sistema possibilitará o início de uma partida |
+| RFUN 2 | O sistema deverá disponibilizar a mescla de células em cada partida em andamento |
+| RFUN 3 | O sistema exibirá instruções de jogo |
+| RFUN 4 | O sistema exibirá créditos do jogo |
+| RFUN 5 | O sistema deverá disponibilizar cinco modos de jogo: fácil, normal, difícil erelógio  |
+| RFUN 6 | O sistema deverá disponibilizar opção de compartilhamento dos resultados nas redes sociais facebook e twitter |
+| RFUN 7 | O sistema deverá disponibilizar tempo total gasto para finalizar a partida ao atingir os objetivos do modo escolhido, junto de um resultado com a pontuação do usuário. |
+| RFUN 8 | O sistema exibirá os recordes do jogador |
+| RFUN 9 | O sistema deverá disponibilizar o fim da partida (GameOver), oferecendo em seguida a opção de início de outra partida. |
 
 #### 3.1.1 Requisito Funcional 1 - RFUN1
+
+O sistema deverá disponibilizar o início de um novo jogo utilizando um botão acessível a qualquer momento, fora da área do grid.
+
+#### 3.1.2 Requisito Funcional 2 - RFUN2
+
+O sistema deverá exibir a pontuação associada a cada célula a todo momento (sujeito a alterações segundo modo de jogo escolhido). Também possibilitará que o jogador mova as células (quando a movimentação delas estiver livre) na direção pretendida, e que a pontuação seja somada no momento de colisão entre células de mesmo valor associado. No momento de colisão, a célula que estiver mais na extremidade da direção escolhida será a remanescente. 
+
+#### 3.1.3 Requisito Funcional 3 - RFUN3
+
+O sistema exibirá pequenas instruções de como jogar uma partida do jogo 2048 a todo momento na interface do cliente. 
+
+#### 3.1.4 Requisito Funcional 4 - RFUN4
+
+O sistema exibirá os créditos do jogo 2048 na tela principal, de forma que os colaboradores estejam visíveis na interface do cliente. 
+
+#### 3.1.5 Requisito Funcional 5 - RFUN5
 
 O sistema deverá disponibilizar cinco modos de jogo: fácil, normal, relógio e difícil.
 
@@ -46,17 +66,21 @@ O sistema deverá disponibilizar cinco modos de jogo: fácil, normal, relógio e
 
 **Difícil**: possui condições semelhantes ao modo Relógio, porém jogador deverá atingir o objetivo do game, mas com tempo limitado. A partida iniciará com 5 segundos disponíveis num cronômetro regressivo disposto na tela e serão somados ao cronômetro 2 segundos, caso nenhum bloco seja somado como resultado de uma movimentação, e 3 caso um ou mais blocos sejam somados como resultado de uma movimentação.
 
-#### 3.1.1 Requisito Funcional 2 - RFUN2
+#### 3.1.6 Requisito Funcional 6 - RFUN2
 
 O sistema deverá disponibilizar opção de compartilhamento dos resultados nas redes sociais facebook e twitter. Esse compartilhamento estará disponível apenas após o usuário chegar num quadrado de número 2048, e pode ser ativado qualquer momento após essa marca conforme o usuário desejar.
 
-#### 3.1.1 Requisito Funcional 3 - RFUN3
+#### 3.1.7 Requisito Funcional 7 - RFUN7
 
 O sistema deverá disponibilizar o tempo gasto de jogo para chegar no 2048 quando o usuário conseguir, e também quando ficar sem movimentos possíveis restantes e chegar no Game Over. A pontuação é calculada somando o resultado de cada junção de quadrados, por exemplo, quando dois quadrados 2 se juntam e viram um de 4, é adicionado 4 a pontução do usuário. Isso vale para quaisquer movimentos que o usuário faça, sendo que se em um mesmo movimento ele consiga dois quadrados de 4, ele terá um acréscimo de 8 na sua pontuação.
 
-#### 3.1.1 Requisito Funcional Quatro - RFUN4
+#### 3.1.8 Requisito Funcional 8 - RFUN8
 
 O sistema deverá armazenar e disponibilizar ao usuário a informação de qual foi a maior célula obtida dentre as partidas jogadas pelo jogador.
+
+#### 3.1.9 Requisito Funcional 9 - RFUN9
+
+O sistema deverá disponibilizar o GameOver no momento em que os objetivos do modo de jogo forem alcançados ou não haja possível movimentação de blocos. Quando os objetivos são alcançados, o jogador vence a partida.
 
 ##3.2 Usabilidade
 
@@ -98,49 +122,49 @@ Teremos apenas o padrão i18n de internacionalização, que pode ser aplicado na
 #### 6.1 CSU 1 - Movimentar e mesclar células
 **Ator**:Jogador
 **Descrição**: O jogador deve ser capaz de movimentar as células no tabuleiro, e as mesclar caso sejam de números iguais.
-**Relação com os requisitos**: 
+**Relação com os requisitos**: RFUN2
 
 #### 6.2 CSU 2 - Gerar Células Aleatórias
 **Ator**: Sistema
 **Descrição**: O sistema deve gerar células novas aleatórias todas as vezes que duas células forem mescladas e que um movimento for feito. As células devem ser de 2 ou 4, também decididos aleatóriamente.
-**Relação com os requisitos**: RFUN5
+**Relação com os requisitos**: RFUN2
 
 #### 6.3 CSU 3 - Diferir células visualmente
 **Ator**: Sistema
 **Descrição**: O sistema deve gerar uma cor diferente para cada número de célula, parando no 4096 e deixando os números subsequentes com a mesma cor gerada para o 4096.
-**Relação com os requisitos**:
+**Relação com os requisitos**: RFUN2, RFUN9
 
 #### 6.4 CSU 4 - Reiniciar/Continuar/Game Over
 **Ator**: Jogador
 **Descrição**: O jogador deve poder reiniciar o jogo em qualquer momento. Quando receber um Game Over por não ter mais movimentos possíveis, o jogo também deve poder ser reiniciado. O jogo também deve salvar o estado atual, permitindo continuar a jogar depois.
-**Relação com os requisitos**: RFUN5
+**Relação com os requisitos**: RFUN1, RFUN9
 
 #### 6.5 CSU 5 - Jogar Modo Fácil
 **Ator**: Jogador
 **Descrição**: Todas as regras anteriores são aplicáveis, porém o jogo é considerado ganho quando ele consegue formar uma célula com o número 1024.
-**Relação com os requisitos**: RFUN1
+**Relação com os requisitos**: RFUN1, RFUN5
 
 #### 6.6 CSU 6 - Jogar Modo Clássico
 **Ator**: Jogador
 **Descrição**: Todas as regras anteriores são aplicáveis, porém o jogo é considerado ganho quando ele consegue formar uma célula com o número 2048.
-**Relação com os requisitos**: RFUN1
+**Relação com os requisitos**: RFUN1, RFUN5
 
 #### 6.7 CSU 7 - Jogar Modo Relógio
 **Ator**: Jogador
 **Descrição**: Funciona como o modo Clássico, porém o jogador pode setar um tempo máximo de jogo, onde ele irá ter um Game Over caso não consiga chegar no número 2048 antes do tempo especificado.
-**Relação com os requisitos**: RFUN1
+**Relação com os requisitos**: RFUN1, RFUN5
 
 #### 6.8 CSU 8  - Jogar Modo Difícil
 **Ator**: Jogador
 **Descrição**: Funcionará como o Modo Relógio, porém quatro células escolhidas aleatoriamente irão ser obfuscadas e o jogador não poderá ver qual é o número delas. O jogador deverá atingir o objetivo do Modo Clássico, mas com tempo limitado. A partida iniciará com 5 segundos disponíveis num cronômetro regressivo disposto na tela e serão somados ao cronômetro 2 segundos, caso nenhum bloco seja somado como resultado de uma movimentação, e 3 caso um ou mais blocos sejam somados como resultado de uma movimentação, com um segundo adicional para cada bloco somado.
-**Relação com os requisitos**: RFUN1, RFUN3
+**Relação com os requisitos**: RFUN1, RFUN5, RFUN7
 
 #### 6.9 CSU 9 - Compartilhar Resultados em Rede Social
 **Ator**: Jogador
 **Descrição**: O Jogador, ao ganhar o jogo em qualquer modo, pode escolher compartilhar seu resultado nas redes sociais Facebook e Twitter, com o seu tempo de jogo, pontução e modo de jogo vencido.
-**Relação com os requisitos**: RFUN2
+**Relação com os requisitos**: RFUN6, RFUN9
 
 #### 6.10 CSU 10 - Visualizar Tempo, Pontuação, Recorde e Maior Célula atigida
 **Ator**: Jogador
 **Descrição**: O jogador deverá poder ver seu tempo de jogo, sua pontuação atual, o seu recorde até agora e a maior célula atingida de todos os tempos.
-**Relação com os requisitos**: RFUN4, RFUN3
+**Relação com os requisitos**: RFUN2, RFUN8
