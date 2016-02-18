@@ -66,7 +66,7 @@ O sistema deverá disponibilizar cinco modos de jogo: fácil, normal, relógio e
 
 **Difícil**: possui condições semelhantes ao modo Relógio, porém jogador deverá atingir o objetivo do game, mas com tempo limitado. A partida iniciará com 5 segundos disponíveis num cronômetro regressivo disposto na tela e serão somados ao cronômetro 2 segundos, caso nenhum bloco seja somado como resultado de uma movimentação, e 3 caso um ou mais blocos sejam somados como resultado de uma movimentação.
 
-#### 3.1.6 Requisito Funcional 6 - RFUN2
+#### 3.1.6 Requisito Funcional 6 - RFUN6
 
 O sistema deverá disponibilizar opção de compartilhamento dos resultados nas redes sociais facebook e twitter. Esse compartilhamento estará disponível apenas após o usuário chegar num quadrado de número 2048, e pode ser ativado qualquer momento após essa marca conforme o usuário desejar.
 
